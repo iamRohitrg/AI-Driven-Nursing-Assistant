@@ -1,0 +1,3 @@
+API key: (Deepgram) : e238e58fed204a2487aee17f7329e22e17bb9453
+
+Gemini api:AIzaSyDhDlU2h6iMeS-w5e6NHbYt1vGEZ-0D8Qs
